@@ -34,7 +34,14 @@ the master copy, and one command sends it there:
 
     git subtree push --prefix site pages main
 
-Here `pages` is a git remote pointing at the public repo. Then go to that repo's
+Here `pages` is a git remote pointing at the public repo. If the push is refused as
+"non-fast-forward", GitHub has committed to the site repo itself. Re-saving the
+custom domain in Settings › Pages does this: it deletes and recreates `CNAME`. The
+site folder here is the master copy, so overwrite:
+
+    git push pages $(git subtree split --prefix site HEAD):main --force
+
+For first-time setup (already done), go to that repo's
 Settings › Pages and set Source to "Deploy from a branch", `main`, `/ (root)`.
 `CNAME` already names the domain, and `.nojekyll` tells GitHub to serve the files
 as they are.
