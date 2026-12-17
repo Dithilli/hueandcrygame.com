@@ -8,9 +8,33 @@ A static site with no build step. Upload this folder as it is to any static host
 | `/` | **The Court Roll** (main page) |
 | `/psalter/` | The Psalter Page |
 | `/night-watch/` | The Night Watch |
+| `/cartulary/` | **The Cartulary**: real documents and news, one short entry each (added 2026-12-17) |
+| `/cartulary/feed.xml` | Its Atom feed |
 | any missing page | `404.html`, "Non est inventus" |
 
 Every page links to the other two in its footer ("The same news in other hands").
+
+## The Cartulary: adding an entry
+
+Each entry is one real document, a short note on it, and where it is printed. There is no build
+step: an entry is one hand-written page.
+
+1. Copy an existing folder, for example `cartulary/siege-of-louth/`, to a new short name.
+2. In its `index.html` change the title (three places in the head, and the `h1`), the
+   description, the canonical address, the number in the docket line, the date line, and the
+   text. Point the "previous" link at the entry before it.
+3. On the entry before it, add the "next" link in the `nav class="turn"` at the foot.
+4. Add the entry at the **top** of the list in `cartulary/index.html`.
+5. Add an `<entry>` at the top of `cartulary/feed.xml` and change the feed's `<updated>`.
+6. Put any page image in `cartulary/img/`, about 1,000 to 1,500 pixels on its long side.
+
+**Rules for what goes in an entry** (the Librarian's):
+
+- Quote only from public-domain editions, and only words checked against the printed page.
+  Say which edition and page, and link to the scan.
+- A modern translation or database is credited and linked, never copied.
+- Page images come from scans of public-domain books. Avoid scans carrying a watermark.
+- The date line gives the feast-day name and the modern date.
 
 ## Before it goes live
 

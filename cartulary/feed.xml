@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>The Cartulary of Hue &amp; Cry</title>
+  <subtitle>Documents of fourteenth-century England, and news of the game.</subtitle>
+  <link href="https://hueandcrygame.com/cartulary/"/>
+  <link rel="self" href="https://hueandcrygame.com/cartulary/feed.xml"/>
+  <id>https://hueandcrygame.com/cartulary/</id>
+  <updated>2026-12-17T12:03:00Z</updated>
+  <author><name>David Szarzynski</name></author>
+  <rights>© 2026 David Szarzynski. HUE &amp; CRY is a trademark of David Szarzynski.</rights>
+  <entry>
+    <title>The knight who besieged Louth</title>
+    <link href="https://hueandcrygame.com/cartulary/siege-of-louth/"/>
+    <id>https://hueandcrygame.com/cartulary/siege-of-louth/</id>
+    <updated>2026-12-17T12:03:00Z</updated>
+    <summary>The pardon of Sir Robert Darcy, 1360: a year-long protection racket on the town of Louth, a justice taken by the throat, and all of it forgiven for service in France.</summary>
+  </entry>
+  <entry>
+    <title>Dead of the pestilence, and not by violence</title>
+    <link href="https://hueandcrygame.com/cartulary/pestilence-at-york/"/>
+    <id>https://hueandcrygame.com/cartulary/pestilence-at-york/</id>
+    <updated>2026-12-17T12:02:00Z</updated>
+    <summary>A York coroner’s roll of August 1349 records a man dead of the pestilence, with his finder and pledges, and dates the day by the feast of St Peter’s Chains.</summary>
+  </entry>
+  <entry>
+    <title>Why it is called Hue and Cry</title>
+    <link href="https://hueandcrygame.com/cartulary/hue-and-cry/"/>
+    <id>https://hueandcrygame.com/cartulary/hue-and-cry/</id>
+    <updated>2026-12-17T12:01:00Z</updated>
+    <summary>The law that gives the game its name: the Statute of Winchester of 1285, which made every town follow the hue and cry and every hundred answer for its robberies.</summary>
+  </entry>
+</feed>
